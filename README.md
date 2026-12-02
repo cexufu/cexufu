@@ -4,7 +4,7 @@
 
 PhD researcher, EPSRC Centre for Doctoral Training in Cyber Security, University of Bristol.
 
-[Website](https://cexufu.github.io) · [Blog: Mechanistic Governance](https://cexufu.github.io/blog/) · [Email](mailto:fucx9501@outlook.com) · [LinkedIn](https://www.linkedin.com/in/cexu_fu)
+[Website](https://cexufu.github.io) · [Blog: Mechanistic Governance](https://cexufu.github.io/notes/) · [Email](mailto:fucx9501@outlook.com) · [LinkedIn](https://www.linkedin.com/in/cexu_fu)
 
 ## What I work on
 
